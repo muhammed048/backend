@@ -1,0 +1,20 @@
+# Virtual Environment
+Include/
+Lib/
+Scripts/
+pyvenv.cfg
+env/
+venv/
+.venv/
+
+
+.env
+a.env
+
+# Database
+instance/
+*.db
+
+# Python Caches
+__pycache__/
+*.pyc
